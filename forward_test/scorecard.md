@@ -1,8 +1,8 @@
 # Forward test scorecard
 
-*Up to the close of 2026-11-30; latest outcome: 2026-12-01. Predictions are written before the day they predict; see `predictions.csv` and its git history.*
+*Up to the close of 2026-12-03; latest outcome: 2026-12-01. Predictions are written before the day they predict; see `predictions.csv` and its git history.*
 
-Predictions made from 2026-11-06 to 2026-11-30: 64 in all, 0 still waiting for their day to close.
+Predictions made from 2026-11-06 to 2026-12-03: 68 in all, 4 still waiting for their day to close.
 
 ## Direction: logistic regression vs "always up"
 

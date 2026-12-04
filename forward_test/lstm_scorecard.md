@@ -1,15 +1,15 @@
 # LSTM forward test scorecard (move size)
 
-*Up to the close of 2026-11-30; latest outcome: 2026-12-01. Predictions are written before the day they predict; see `lstm_predictions.csv` and its git history.*
+*Up to the close of 2026-12-03; latest outcome: 2026-12-01. Predictions are written before the day they predict; see `lstm_predictions.csv` and its git history.*
 
-Predictions made from 2026-11-06 to 2026-11-30: 64 scored, 0 still waiting.
+Predictions made from 2026-11-06 to 2026-12-03: 64 scored, 4 still waiting.
 
 | Stock | Model trained in | Trained through | Epochs chosen (each seed) |
 | --- | --- | --- | --- |
-| SPY | 2026-11 | 2026-11-05 | 4, 5, 1 |
-| NVDA | 2026-11 | 2026-11-05 | 3, 2, 4 |
-| AAPL | 2026-11 | 2026-11-05 | 3, 3, 9 |
-| GOOGL | 2026-11 | 2026-11-05 | 1, 4, 13 |
+| SPY | 2026-12 | 2026-12-02 | 1, 10, 1 |
+| NVDA | 2026-12 | 2026-12-02 | 4, 2, 2 |
+| AAPL | 2026-12 | 2026-12-02 | 10, 2, 4 |
+| GOOGL | 2026-12 | 2026-12-02 | 7, 4, 9 |
 
 ## Against the Recent swing rule
 

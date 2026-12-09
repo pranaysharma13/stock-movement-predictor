@@ -1,8 +1,8 @@
 # LSTM forward test scorecard (move size)
 
-*Up to the close of 2026-12-07; latest outcome: 2026-12-07. Predictions are written before the day they predict; see `lstm_predictions.csv` and its git history.*
+*Up to the close of 2026-12-08; latest outcome: 2026-12-08. Predictions are written before the day they predict; see `lstm_predictions.csv` and its git history.*
 
-Predictions made from 2026-11-06 to 2026-12-07: 72 scored, 4 still waiting.
+Predictions made from 2026-11-06 to 2026-12-08: 76 scored, 4 still waiting.
 
 | Stock | Model trained in | Trained through | Epochs chosen (each seed) |
 | --- | --- | --- | --- |
@@ -15,22 +15,22 @@ Predictions made from 2026-11-06 to 2026-12-07: 72 scored, 4 still waiting.
 
 | Stock | Days scored | LSTM | Recent swing | Edge | p-value |
 | --- | --- | --- | --- | --- | --- |
-| SPY | 18 | 61.1% | 66.7% | -5.6 ± 10.6 points | 1.000 |
-| NVDA | 18 | 83.3% | 83.3% | +0.0 ± 0.0 points | 1.000 |
-| AAPL | 18 | 44.4% | 55.6% | -11.1 ± 30.4 points | 0.855 |
-| GOOGL | 18 | 66.7% | 38.9% | +27.8 ± 25.8 points | 0.062 |
-| All four | 72 | 63.9% | 61.1% | +2.8 ± 10.9 points | 0.402 |
+| SPY | 19 | 57.9% | 63.2% | -5.3 ± 10.0 points | 1.000 |
+| NVDA | 19 | 78.9% | 78.9% | +0.0 ± 0.0 points | 1.000 |
+| AAPL | 19 | 42.1% | 57.9% | -15.8 ± 30.1 points | 0.910 |
+| GOOGL | 19 | 68.4% | 36.8% | +31.6 ± 25.5 points | 0.035 |
+| All four | 76 | 61.8% | 59.2% | +2.6 ± 10.9 points | 0.407 |
 
 ## Against logistic regression, on the same days
 
 | Stock | Days | LSTM | Logistic regression | p-value |
 | --- | --- | --- | --- | --- |
-| SPY | 18 | 61.1% | 66.7% | 1.000 |
-| NVDA | 18 | 83.3% | 83.3% | 1.000 |
-| AAPL | 18 | 44.4% | 55.6% | 0.855 |
-| GOOGL | 18 | 66.7% | 61.1% | 0.500 |
-| All four | 72 | 63.9% | 66.7% | 0.828 |
+| SPY | 19 | 57.9% | 63.2% | 1.000 |
+| NVDA | 19 | 78.9% | 78.9% | 1.000 |
+| AAPL | 19 | 42.1% | 52.6% | 0.855 |
+| GOOGL | 19 | 68.4% | 63.2% | 0.500 |
+| All four | 76 | 61.8% | 64.5% | 0.828 |
 
 ## How much to read into this
 
-Each stock has at most 18 scored days, so each accuracy is uncertain by about ±24 points. The backtest edge over Recent swing was 1.5 to 3.7 points; confirming an edge that size takes roughly 1,400 to 3,800 scored days per stock. The p-values are paired tests, one-sided and not corrected for the four stocks; the ranges are two-sided.
+Each stock has at most 19 scored days, so each accuracy is uncertain by about ±23 points. The backtest edge over Recent swing was 1.5 to 3.7 points; confirming an edge that size takes roughly 1,400 to 3,800 scored days per stock. The p-values are paired tests, one-sided and not corrected for the four stocks; the ranges are two-sided.

@@ -1,8 +1,8 @@
 # LSTM forward test scorecard (move size)
 
-*Up to the close of 2026-12-11; latest outcome: 2026-12-14. Predictions are written before the day they predict; see `lstm_predictions.csv` and its git history.*
+*Up to the close of 2026-12-16; latest outcome: 2026-12-14. Predictions are written before the day they predict; see `lstm_predictions.csv` and its git history.*
 
-Predictions made from 2026-11-06 to 2026-12-11: 92 scored, 0 still waiting.
+Predictions made from 2026-11-06 to 2026-12-16: 92 scored, 4 still waiting.
 
 | Stock | Model trained in | Trained through | Epochs chosen (each seed) |
 | --- | --- | --- | --- |
